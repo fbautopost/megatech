@@ -11,7 +11,7 @@ export default function App() {
       id: 1,
       name: "Gaming PC Pro X",
       category: "Gaming PC",
-      price: "Rs 1,299",
+      price: "Rs 180,299",
       image: "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=400&h=300&fit=crop",
       rating: 5,
       specs: "RTX 4070 | i7-13700K | 32GB RAM"
@@ -20,7 +20,7 @@ export default function App() {
       id: 2,
       name: "UltraBook Elite",
       category: "Laptop",
-      price: "Rs 899",
+      price: "Rs 150,000",
       image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop",
       rating: 4,
       specs: "Intel i5 | 16GB RAM | 512GB SSD"
@@ -29,7 +29,7 @@ export default function App() {
       id: 3,
       name: "Gaming Beast Station",
       category: "Gaming PC",
-      price: "Rs 2,499",
+      price: "Rs 149,000",
       image: "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=400&h=300&fit=crop",
       rating: 5,
       specs: "RTX 4090 | i9-14900K | 64GB RAM"
@@ -38,7 +38,7 @@ export default function App() {
       id: 4,
       name: "ProBook Creator",
       category: "Laptop",
-      price: "Rs 1,599",
+      price: "Rs 135,599",
       image: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=300&fit=crop",
       rating: 5,
       specs: "M2 Chip | 32GB RAM | 1TB SSD"
@@ -47,7 +47,7 @@ export default function App() {
       id: 5,
       name: "RGB Gaming Keyboard",
       category: "Accessories",
-      price: "Rs 129",
+      price: "Rs 1,200",
       image: "https://images.unsplash.com/photo-1595225476474-87563907a212?w=400&h=300&fit=crop",
       rating: 4,
       specs: "Mechanical | RGB Backlit"
@@ -56,7 +56,7 @@ export default function App() {
       id: 6,
       name: "Wireless Gaming Mouse",
       category: "Accessories",
-      price: "Rs 79",
+      price: "Rs 800",
       image: "https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=300&fit=crop",
       rating: 4,
       specs: "16000 DPI | Wireless"
@@ -313,8 +313,8 @@ export default function App() {
             <div className="footer-column">
               <h4 className="footer-title">Contact</h4>
               <div className="footer-contact">
-                <p>Email: info@megatech.com</p>
-                <p>Phone: +92-3069293923</p>
+                <p>Email: megatechsolution1348@hotmail.com</p>
+                <p>Phone: 92-306-9293923</p>
                 <p>Mon-Fri: 9AM - 6PM</p>
               </div>
             </div>
