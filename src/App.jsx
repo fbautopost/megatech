@@ -314,7 +314,7 @@ export default function App() {
               <h4 className="footer-title">Contact</h4>
               <div className="footer-contact">
                 <p>Email: info@megatech.com</p>
-                <p>Phone: +1 (555) 123-4567</p>
+                <p>Phone: +92-3069293923</p>
                 <p>Mon-Fri: 9AM - 6PM</p>
               </div>
             </div>
