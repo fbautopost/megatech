@@ -11,7 +11,7 @@ export default function App() {
       id: 1,
       name: "Gaming PC Pro X",
       category: "Gaming PC",
-      price: "$1,299",
+      price: "Rs 1,299",
       image: "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=400&h=300&fit=crop",
       rating: 5,
       specs: "RTX 4070 | i7-13700K | 32GB RAM"
@@ -20,7 +20,7 @@ export default function App() {
       id: 2,
       name: "UltraBook Elite",
       category: "Laptop",
-      price: "$899",
+      price: "Rs 899",
       image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop",
       rating: 4,
       specs: "Intel i5 | 16GB RAM | 512GB SSD"
@@ -29,7 +29,7 @@ export default function App() {
       id: 3,
       name: "Gaming Beast Station",
       category: "Gaming PC",
-      price: "$2,499",
+      price: "Rs 2,499",
       image: "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=400&h=300&fit=crop",
       rating: 5,
       specs: "RTX 4090 | i9-14900K | 64GB RAM"
@@ -38,7 +38,7 @@ export default function App() {
       id: 4,
       name: "ProBook Creator",
       category: "Laptop",
-      price: "$1,599",
+      price: "Rs 1,599",
       image: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=300&fit=crop",
       rating: 5,
       specs: "M2 Chip | 32GB RAM | 1TB SSD"
@@ -47,7 +47,7 @@ export default function App() {
       id: 5,
       name: "RGB Gaming Keyboard",
       category: "Accessories",
-      price: "$129",
+      price: "Rs 129",
       image: "https://images.unsplash.com/photo-1595225476474-87563907a212?w=400&h=300&fit=crop",
       rating: 4,
       specs: "Mechanical | RGB Backlit"
@@ -56,7 +56,7 @@ export default function App() {
       id: 6,
       name: "Wireless Gaming Mouse",
       category: "Accessories",
-      price: "$79",
+      price: "Rs 79",
       image: "https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=300&fit=crop",
       rating: 4,
       specs: "16000 DPI | Wireless"
@@ -64,7 +64,7 @@ export default function App() {
   ];
 
   const features = [
-    { icon: <Truck size={32} />, title: "Free Shipping", desc: "On orders over $500" },
+    { icon: <Truck size={32} />, title: "Free Shipping", desc: "On orders over Rs 500" },
     { icon: <Shield size={32} />, title: "2 Year Warranty", desc: "Full coverage protection" },
     { icon: <Phone size={32} />, title: "24/7 Support", desc: "Always here to help" }
   ];
