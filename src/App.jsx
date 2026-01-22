@@ -222,7 +222,7 @@ export default function App() {
               </p>
               <div className="stats-grid">
                 <div className="stat-item">
-                  <div className="stat-number">10+</div>
+                  <div className="stat-number">05+</div>
                   <div className="stat-label">Years</div>
                 </div>
                 <div className="stat-item">
