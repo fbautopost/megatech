@@ -215,7 +215,7 @@ export default function App() {
             <div className="about-content">
               <h2 className="about-title">About Mega Tech Solutions</h2>
               <p className="about-text">
-                For over 10 years, we've been the trusted source for gaming enthusiasts and professionals seeking top-tier computer hardware. Our mission is to provide cutting-edge technology at competitive prices with exceptional customer service.
+                For over 05 years, we've been the trusted source for gaming enthusiasts and professionals seeking top-tier computer hardware. Our mission is to provide cutting-edge technology at competitive prices with exceptional customer service.
               </p>
               <p className="about-text">
                 Whether you're building your dream gaming rig or upgrading your workstation, our expert team is here to guide you every step of the way.
